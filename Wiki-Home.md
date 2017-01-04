@@ -362,12 +362,3 @@ Here's where we will post different links, ideas, problems, solutions.  Feel fre
 * [Reginald Braithwaite](https://twitter.com/raganwald) Author, "JavaScript Allongé", speaker, PagerDuty
 * [YDKJS](https://twitter.com/ydkjs) You Don't Know JS, O'Reilly book series by Kyle Simpson
 
-## Attendees
-Please sign our digital guest book by posting your Twitter handle or name below
-
-* David Choi
-* Matthew_Brown
-* @manrajp
-* Peter Hartmann 
-* German Hubieral
-* Larry Reader
