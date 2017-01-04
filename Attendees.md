@@ -1,0 +1,12 @@
+## Attendees 2017
+Please sign our digital guest book by posting your Twitter handle or name below
+
+**12/23/2017**
+* David Choi
+* Matthew_Brown
+* @manrajp
+* Peter Hartmann 
+* German Hubieral
+* Larry Reader
+
+**1/4/2017**
