@@ -17,3 +17,5 @@ Please sign our digital guest book by posting your Twitter handle or name below
 * Mike Connery
 * Jefferson Faseler
 * Dan Lavin
+*Eddymer Diaz
+*Kim Yarborough
