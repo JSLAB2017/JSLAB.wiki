@@ -20,3 +20,4 @@ Please sign our digital guest book by posting your Twitter handle or name below
 * Eddymer Diaz
 * Kim Yarborough
 * Kali Blocker
+* Ana Toledano
