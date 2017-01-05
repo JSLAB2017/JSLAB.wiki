@@ -14,7 +14,7 @@ Please sign our digital guest book by posting your Twitter handle or name below
 * David Choi
 * Richard Yang
 * Larry Reader
-* Mike Connery
+* Mike Connery (github = 'WaterBear1')
 * Jefferson Faseler
 * Dan Lavin
 * Eddymer Diaz
