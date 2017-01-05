@@ -19,3 +19,4 @@ Please sign our digital guest book by posting your Twitter handle or name below
 * Dan Lavin
 * Eddymer Diaz
 * Kim Yarborough
+* Kali Blocker
