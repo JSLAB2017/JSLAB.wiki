@@ -11,3 +11,4 @@ Please sign our digital guest book by posting your Twitter handle or name below
 
 **1/4/2017**
 * Matthew Brown
+* David Choi
