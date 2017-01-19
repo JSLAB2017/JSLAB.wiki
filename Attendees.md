@@ -27,3 +27,4 @@ Please sign our digital guest book by posting your Twitter handle or name below
 * Matthew Brown
 * Tyler Greysun
 * Larry Reader
+* David Choi
