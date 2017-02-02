@@ -33,3 +33,4 @@ Please sign our digital guest book by posting your Twitter handle or name below
 * Amir Djavaherian
 * Ian Moritz
 * Mike Connery
+* Vanessa Rene (github: vjrene)
