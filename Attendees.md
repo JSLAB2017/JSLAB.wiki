@@ -1,5 +1,5 @@
 ## Attendees 2017
-Please sign our digital guest book by posting your Twitter handle or name below
+Please sign our digital guest book by posting your github or twitter handle or name below
 
 **12/23/2017**
 * David Choi
@@ -29,7 +29,7 @@ Please sign our digital guest book by posting your Twitter handle or name below
 * Larry Reader
 * David Choi
 
-**2/1/2017
+**2/1/2017**
 * Amir Djavaherian
 * Ian Moritz
 * Mike Connery
