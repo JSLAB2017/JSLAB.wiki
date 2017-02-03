@@ -1,8 +1,4 @@
-# Welcome to the JSLAB Wiki.
-
-Here's where we will post different links, ideas, problems, solutions.  Feel free to update this page as you see fit.
-
-## Required Reading (Online resources) [essential-javascript-links](https://github.com/ericelliott/essential-javascript-links)
+## Reading and Resources (Online resources) [essential-javascript-links](https://github.com/ericelliott/essential-javascript-links)
 
 * [Learn to Code: 13 Tips That Could Save You Years of Effort](https://medium.com/javascript-scene/learn-to-code-13-tips-that-could-save-you-years-of-effort-92ce799a3e1f) #article
 * [Learn JavaScript Essentials (for all skill levels)](https://medium.com/javascript-scene/learn-javascript-b631a4af11f2) One clear path to JavaScript mastery #article
