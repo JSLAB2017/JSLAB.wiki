@@ -39,3 +39,4 @@ Please sign our digital guest book by posting your github or twitter handle or n
 * Amir Djavaherian
 * Joe Kinney
 * Larry Reader
+* Dan Lavin
