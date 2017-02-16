@@ -37,3 +37,4 @@ Please sign our digital guest book by posting your github or twitter handle or n
 
 **2/15/2017**
 * Amir Djavaherian
+* Joe Kinney
