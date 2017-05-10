@@ -52,3 +52,5 @@ Please sign our digital guest book by posting your github or twitter handle or n
 
 **5/10/2017**
 * Amir Djavaherian
+* Kieran Cusack
+* John Tenezaca
